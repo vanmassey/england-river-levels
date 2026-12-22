@@ -7,48 +7,48 @@
       "label": "Alwinton Bridge - level-stage-i-15_min-m",
       "station_reference": "022014",
       "unit": "m",
-      "value": 0.637,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.466,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/023008-level-stage-i-15_min-m",
       "label": "Rede Bridge - level-stage-i-15_min-m",
       "station_reference": "023008",
       "unit": "m",
-      "value": 0.678,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.553,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/023036-level-stage-i-15_min-m",
       "label": "Allen Mill Bridge - level-stage-i-15_min-m",
       "station_reference": "023036",
       "unit": "m",
-      "value": 0.424,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.339,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/055003_TG_316-level-stage-i-15_min-mASD",
       "label": "Lugwardine LVL - level-stage-i-15_min-mASD",
       "station_reference": "055003_TG_316",
       "unit": "mASD",
-      "value": 2.448,
-      "date_time": "2026-12-22T00:34:38Z"
+      "value": 2.398,
+      "date_time": "2026-12-22T23:04:39Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1029TH-level-downstage-i-15_min-mASD",
       "label": "RIVER DIKLER AT BOURTON ON THE WATER - level-downstage-i-15_min-mASD",
       "station_reference": "1029TH",
       "unit": "mASD",
-      "value": -0.097,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": -0.135,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1029TH-level-stage-i-15_min-mASD",
       "label": "RIVER DIKLER AT BOURTON ON THE WATER - level-stage-i-15_min-mASD",
       "station_reference": "1029TH",
       "unit": "mASD",
-      "value": 0.202,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.188,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1090_w2TH-level-stage-i-15_min-_",
@@ -71,40 +71,40 @@
       "label": "MANOR FARM BROOK AT LETCOMBE REGIS - level-stage-i-15_min-mASD",
       "station_reference": "1771TH",
       "unit": "mASD",
-      "value": -0.175,
-      "date_time": "2026-12-21T08:00:00Z"
+      "value": -0.176,
+      "date_time": "2026-12-22T08:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2011-level-stage-i-15_min-mASD",
       "label": "Harford Hill LVL - level-stage-i-15_min-mASD",
       "station_reference": "2011",
       "unit": "mASD",
-      "value": 0.349,
-      "date_time": "2026-12-22T00:21:54Z"
+      "value": 0.315,
+      "date_time": "2026-12-22T23:06:41Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2020-level-stage-i-15_min-mASD",
       "label": "Yeaton LVL - level-stage-i-15_min-mASD",
       "station_reference": "2020",
       "unit": "mASD",
-      "value": 0.234,
-      "date_time": "2026-12-22T00:28:39Z"
+      "value": 0.265,
+      "date_time": "2026-12-22T22:58:41Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2067-level-stage-i-15_min-mASD",
       "label": "Swindon LVL - level-stage-i-15_min-mASD",
       "station_reference": "2067",
       "unit": "mASD",
-      "value": 1.52,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 1.317,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2095-level-stage-i-15_min-mASD",
       "label": "Little Alne LVL - level-stage-i-15_min-mASD",
       "station_reference": "2095",
       "unit": "mASD",
-      "value": 1.28,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 1.131,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2206-level-downstage-i-15_min-mASD",
@@ -119,56 +119,56 @@
       "label": "Merrywalks LVL - level-stage-i-15_min-mASD",
       "station_reference": "2206",
       "unit": "mASD",
-      "value": 0.206,
-      "date_time": "2026-12-22T00:30:39Z"
+      "value": 0.197,
+      "date_time": "2026-12-22T23:00:40Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2241TH-level-downstage-i-15_min-mASD",
       "label": "RIVER SHALBOURNE AT HUNGERFORD - level-downstage-i-15_min-mASD",
       "station_reference": "2241TH",
       "unit": "mASD",
-      "value": -0.227,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": -0.229,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2241TH-level-stage-i-15_min-mASD",
       "label": "RIVER SHALBOURNE AT HUNGERFORD - level-stage-i-15_min-mASD",
       "station_reference": "2241TH",
       "unit": "mASD",
-      "value": 0.058,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.057,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2406TH-level-stage-i-15_min-mASD",
       "label": "River Loddon at Chineham - level-stage-i-15_min-mASD",
       "station_reference": "2406TH",
       "unit": "mASD",
-      "value": 0.246,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.242,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2642-level-stage-i-15_min-mASD",
       "label": "Worcester LVL - level-stage-i-15_min-mASD",
       "station_reference": "2642",
       "unit": "mASD",
-      "value": 1.229,
-      "date_time": "2026-12-22T00:21:41Z"
+      "value": 1.158,
+      "date_time": "2026-12-22T23:06:42Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2804TH-level-stage-i-15_min-mASD",
       "label": "River Pinn at Pinner (Eastcote Road) - level-stage-i-15_min-mASD",
       "station_reference": "2804TH",
       "unit": "mASD",
-      "value": 0.484,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.431,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2870TH-level-stage-i-15_min-mASD",
       "label": "RIVER COLNE AT DENHAM - level-stage-i-15_min-mASD",
       "station_reference": "2870TH",
       "unit": "mASD",
-      "value": 0.207,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.181,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/3400TH-level-stage-i-15_min-mAOD",
@@ -183,40 +183,40 @@
       "label": "THAMES AT KINGSTON (TEDDINGTON) - level-stage-i-15_min-mASD",
       "station_reference": "3400TH",
       "unit": "mASD",
-      "value": 4.61,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 4.614,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4036-level-stage-i-15_min-mASD",
       "label": "Twyford Bridge FLOW - level-stage-i-15_min-mASD",
       "station_reference": "4036",
       "unit": "mASD",
-      "value": 0.941,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.931,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4064-level-stage-i-15_min-mASD",
       "label": "Scotter LVL - level-stage-i-15_min-mASD",
       "station_reference": "4064",
       "unit": "mASD",
-      "value": 0.087,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.082,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4124-level-stage-i-15_min-mASD",
       "label": "Aston Bridge LVL - level-stage-i-15_min-mASD",
       "station_reference": "4124",
       "unit": "mASD",
-      "value": 1.325,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 1.443,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4161-level-stage-i-15_min-mASD",
       "label": "Great Glen LVL - level-stage-i-15_min-mASD",
       "station_reference": "4161",
       "unit": "mASD",
-      "value": 0.936,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.977,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/43119-level-stage-i-15_min-m",
@@ -247,8 +247,8 @@
       "label": "LITTON CHENEY DL - level-stage-i-15_min-m",
       "station_reference": "44112",
       "unit": "m",
-      "value": 0.111,
-      "date_time": "2026-12-22T00:00:00Z"
+      "value": 0.106,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4435-level-stage-i-15_min-mASD",
@@ -263,56 +263,56 @@
       "label": "REWE - level-stage-i-15_min-m",
       "station_reference": "45134",
       "unit": "m",
-      "value": 0.814,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.651,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/45171-level-stage-i-15_min-m",
       "label": "DAWLISH - level-stage-i-15_min-m",
       "station_reference": "45171",
       "unit": "m",
-      "value": 0.277,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.254,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/46119-level-stage-i-15_min-m",
       "label": "LODDISWELL - level-stage-i-15_min-m",
       "station_reference": "46119",
       "unit": "m",
-      "value": 0.696,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.604,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/46128-level-stage-i-15_min-m",
       "label": "ROLSTER BRIDGE - level-stage-i-15_min-m",
       "station_reference": "46128",
       "unit": "m",
-      "value": 0.463,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.404,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4615TH-level-downstage-i-15_min-mASD",
       "label": "River Lee at Luton (Toddington Road) - level-downstage-i-15_min-mASD",
       "station_reference": "4615TH",
       "unit": "mASD",
-      "value": 0.048,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.027,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4615TH-level-height-i-15_min-mASD",
       "label": "Toddington Road FWS - level-height-i-15_min-mASD",
       "station_reference": "4615TH",
       "unit": "mASD",
-      "value": 0.001,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.004,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4615TH-level-stage-i-15_min-mASD",
       "label": "River Lee at Luton (Toddington Road) - level-stage-i-15_min-mASD",
       "station_reference": "4615TH",
       "unit": "mASD",
-      "value": 0.048,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.032,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/47140-level-stage-i-15_min-m",
@@ -327,24 +327,24 @@
       "label": "PENRYN TRELAWNEY PARK - level-downstage-i-15_min-mASD",
       "station_reference": "48143",
       "unit": "mASD",
-      "value": -13.027,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": -13.025,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4827TH-level-stage-i-15_min-mASD",
       "label": "STEVENAGE BR AT STEVENAGE(BRAGBURY PK) - level-stage-i-15_min-mASD",
       "station_reference": "4827TH",
       "unit": "mASD",
-      "value": 0.14,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.092,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/52119-level-stage-i-15_min-mASD",
       "label": "GAW BRIDGE - level-stage-i-15_min-mASD",
       "station_reference": "52119",
       "unit": "mASD",
-      "value": 1.426,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 1.122,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/52207-level-stage-i-15_min-m",
@@ -367,8 +367,8 @@
       "label": "BRISTOL HARBOUR PASSAGE STREET - level-stage-i-15_min-mASD",
       "station_reference": "531109",
       "unit": "mASD",
-      "value": 6.12,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 6.159,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/531118-level-stage-i-15_min-m",
@@ -407,72 +407,72 @@
       "label": "Chingford FW - level-stage-i-15_min-mASD",
       "station_reference": "5376TH",
       "unit": "mASD",
-      "value": 0.288,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.255,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/5380TH-level-downstage-i-15_min-mASD",
       "label": "LEE FLOOD CHANNEL WALTHAMSTOW(LOW HALL) - level-downstage-i-15_min-mASD",
       "station_reference": "5380TH",
       "unit": "mASD",
-      "value": -1.186,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": -1.213,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/5380TH-level-stage-i-15_min-mASD",
       "label": "LEE FLOOD CHANNEL WALTHAMSTOW(LOW HALL) - level-stage-i-15_min-mASD",
       "station_reference": "5380TH",
       "unit": "mASD",
-      "value": 0.164,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.183,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/684027-level-stage-i-15_min-m",
       "label": "Bridge Trafford - level-stage-i-15_min-m",
       "station_reference": "684027",
       "unit": "m",
-      "value": 0.405,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.954,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/690203-level-stage-i-15_min-m",
       "label": "Rochdale ETW - level-stage-i-15_min-m",
       "station_reference": "690203",
       "unit": "m",
-      "value": 0.295,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.241,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/690611-level-stage-i-15_min-m",
       "label": "Collyhurst Weir - level-stage-i-15_min-m",
       "station_reference": "690611",
       "unit": "m",
-      "value": 0.235,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.173,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/693115-level-stage-i-15_min-m",
       "label": "Northern Moor - level-stage-i-15_min-m",
       "station_reference": "693115",
       "unit": "m",
-      "value": 0.274,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.237,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/693426-level-stage-i-15_min-m",
       "label": "Prestbury - level-stage-i-15_min-m",
       "station_reference": "693426",
       "unit": "m",
-      "value": 0.552,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.468,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/720215-level-stage-i-15_min-m",
       "label": "Brock A6 - level-stage-i-15_min-m",
       "station_reference": "720215",
       "unit": "m",
-      "value": 0.49,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.445,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/720517-level-stage-i-15_min----",
@@ -487,80 +487,80 @@
       "label": "St Michaels - level-stage-i-15_min-m",
       "station_reference": "720517",
       "unit": "m",
-      "value": 1.178,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.635,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/730506-level-stage-i-15_min-m",
       "label": "Victoria Bridge - level-stage-i-15_min-m",
       "station_reference": "730506",
       "unit": "m",
-      "value": 1.461,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 1.395,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/735225-level-stage-i-15_min-m",
       "label": "Far Sawrey - level-stage-i-15_min-m",
       "station_reference": "735225",
       "unit": "m",
-      "value": 0.863,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.794,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/740101-level-stage-i-15_min-m",
       "label": "Ulpha - level-stage-i-15_min-m",
       "station_reference": "740101",
       "unit": "m",
-      "value": 0.652,
-      "date_time": "2026-12-21T15:00:00Z"
+      "value": 0.584,
+      "date_time": "2026-12-22T15:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/760502-level-stage-i-15_min-m",
       "label": "Temple Sowerby - level-stage-i-15_min-m",
       "station_reference": "760502",
       "unit": "m",
-      "value": 0.911,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.817,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/761659-level-stage-i-15_min-m",
       "label": "Eamont Bidge Farm - level-stage-i-15_min-m",
       "station_reference": "761659",
       "unit": "m",
-      "value": 0.77,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.693,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/765045-level-stage-i-15_min-m",
       "label": "Denton Holme - level-stage-i-15_min-m",
       "station_reference": "765045",
       "unit": "m",
-      "value": 0.758,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.531,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E1147-level-stage-i-15_min-mASD",
       "label": "GOULCEBY GS WITS - level-stage-i-15_min-mASD",
       "station_reference": "E1147",
       "unit": "mASD",
-      "value": 0.088,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.078,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E12442-level-stage-i-15_min-mASD",
       "label": "HIGHBRIDGE GS - level-stage-i-15_min-mASD",
       "station_reference": "E12442",
       "unit": "mASD",
-      "value": 0.389,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.374,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E2043-level-stage-i-15_min-mASD",
       "label": "SURFLEET SLUICE WITS - level-stage-i-15_min-mASD",
       "station_reference": "E2043",
       "unit": "mASD",
-      "value": 0.636,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.617,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E21127-level-stage-i-15_min-m",
@@ -575,16 +575,16 @@
       "label": "HEMINGFORD GREY SLUICE - level-stage-i-15_min-mASD",
       "station_reference": "E21136",
       "unit": "mASD",
-      "value": 0.227,
-      "date_time": "2026-12-22T00:00:00Z"
+      "value": 0.213,
+      "date_time": "2026-12-22T21:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E21563-level-tidal_level-i-15_min-mAOD",
       "label": "BARTON BROAD TS - level-tidal_level-i-15_min-mAOD",
       "station_reference": "E21563",
       "unit": "mAOD",
-      "value": 0.503,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.528,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E21720-level-stage-i-15_min-m",
@@ -600,63 +600,63 @@
       "station_reference": "E2790",
       "unit": "mASD",
       "value": 0.879,
-      "date_time": "2026-12-22T00:15:00Z"
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E2901-level-stage-i-15_min-mASD",
       "label": "CLAYPOLE MILL R WITHAM GS - level-stage-i-15_min-mASD",
       "station_reference": "E2901",
       "unit": "mASD",
-      "value": 0.208,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.197,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E4411-level-stage-i-15_min-mASD",
       "label": "SLEA TILTING GATE WITS - level-stage-i-15_min-mASD",
       "station_reference": "E4411",
       "unit": "mASD",
-      "value": 0.361,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.353,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E70024-level-tidal_level-Mean-15_min-m",
       "label": "Lowestoft - level-tidal_level-Mean-15_min-m",
       "station_reference": "E70024",
       "unit": "m",
-      "value": 1.185,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 1.853,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E70039-level-tidal_level-Mean-15_min-mAOD",
       "label": "Lowestoft - level-tidal_level-Mean-15_min-mAOD",
       "station_reference": "E70039",
       "unit": "mAOD",
-      "value": -0.315,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.353,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E72624-level-tidal_level-Mean-15_min-m",
       "label": "Avonmouth Portbury - level-tidal_level-Mean-15_min-m",
       "station_reference": "E72624",
       "unit": "m",
-      "value": 3.781,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 3.419,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E72639-level-tidal_level-Mean-15_min-mAOD",
       "label": "Avonmouth Portbury - level-tidal_level-Mean-15_min-mAOD",
       "station_reference": "E72639",
       "unit": "mAOD",
-      "value": -2.719,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": -3.081,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E8266-level-stage-i-15_min-mASD",
       "label": "ARDINGLY OUSE GS - level-stage-i-15_min-mASD",
       "station_reference": "E8266",
       "unit": "mASD",
-      "value": 0.31,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.226,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E9250-level-stage-i-15_min-mAOD",
@@ -679,16 +679,16 @@
       "label": "Worsbrough - level-stage-i-15_min-m",
       "station_reference": "F0815",
       "unit": "m",
-      "value": 0.091,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.086,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/F1906-level-stage-i-15_min-m",
       "label": "Netherside Hall - level-stage-i-15_min-m",
       "station_reference": "F1906",
       "unit": "m",
-      "value": 0.761,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.632,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/F2102-level-stage-i-15_min----",
@@ -703,8 +703,8 @@
       "label": "Skip Bridge - level-stage-i-15_min-m",
       "station_reference": "F2102",
       "unit": "m",
-      "value": 1.766,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 1.884,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L08015-level-stage-i-15_min----",
@@ -719,32 +719,32 @@
       "label": "Darfield Bridge - level-stage-i-15_min-m",
       "station_reference": "L08015",
       "unit": "m",
-      "value": 0.314,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.294,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L1115-level-stage-i-15_min-m",
       "label": "Kirkburton Riley Lane - level-stage-i-15_min-m",
       "station_reference": "L1115",
       "unit": "m",
-      "value": 0.01,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.004,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L1203-level-stage-i-15_min-m",
       "label": "Copley Bridge - level-stage-i-15_min-m",
       "station_reference": "L1203",
       "unit": "m",
-      "value": 0.548,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.501,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L1931-level-stage-i-15_min-m",
       "label": "Addingham Town Beck - level-stage-i-15_min-m",
       "station_reference": "L1931",
       "unit": "m",
-      "value": 0.177,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.148,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L2011-level-stage-i-15_min----",
@@ -767,16 +767,16 @@
       "label": "Nun Appleton Fleet PS - level-stage-i-15_min-mAOD",
       "station_reference": "L2011",
       "unit": "mAOD",
-      "value": 3.285,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 3.491,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L2322-level-stage-i-15_min-m",
       "label": "Romanby - level-stage-i-15_min-m",
       "station_reference": "L2322",
       "unit": "m",
-      "value": 0.046,
-      "date_time": "2026-12-22T00:15:00Z"
+      "value": 0.048,
+      "date_time": "2026-12-22T22:45:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L2517-level-stage-i-15_min-m",
@@ -791,16 +791,16 @@
       "label": "Sinnington - level-stage-i-15_min-m",
       "station_reference": "L2545",
       "unit": "m",
-      "value": 0.467,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.36,
+      "date_time": "2026-12-22T23:00:00Z"
     },
     {
       "id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L3404-level-stage-i-15_min-mAOD",
       "label": "North America - level-stage-i-15_min-mAOD",
       "station_reference": "L3404",
       "unit": "mAOD",
-      "value": 0.546,
-      "date_time": "2026-12-22T00:30:00Z"
+      "value": 0.537,
+      "date_time": "2026-12-22T23:00:00Z"
     }
   ]
 }
